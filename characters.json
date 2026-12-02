@@ -1,0 +1,2455 @@
+[
+  {
+    "id": "saorin",
+    "name": "サオリン",
+    "representative": "サオリン",
+    "description": "やさしい返事から園長さんスタイルまで、気持ちを明るく届けるメインキャラクター。",
+    "mark": "S",
+    "accent": "#e9a1af",
+    "image": "assets/saorin-sticker-sample.png",
+    "category": "人物",
+    "products": [
+      {
+        "id": "6b0bd23f9f308d618d52916f",
+        "title": "サオリンの冬も甘え放題 絵文字",
+        "type": "emoji",
+        "storeUrl": "https://store.line.me/emojishop/product/6b0bd23f9f308d618d52916f/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "6b0bd2389f308d618d52916e",
+        "title": "サオリンの冬の気づかい 絵文字",
+        "type": "emoji",
+        "storeUrl": "https://store.line.me/emojishop/product/6b0bd2389f308d618d52916e/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194652",
+        "title": "サオリン園長の保育園",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194652/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194648",
+        "title": "サオリン先生の幼稚園",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194648/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194659",
+        "title": "サオリン先生の小学校",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194659/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194664",
+        "title": "サオリンの農園",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194664/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194672",
+        "title": "サオリンのプラネタリウム",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194672/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194660",
+        "title": "サオリン座長の劇場",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194660/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194662",
+        "title": "サオリン館長の図書館",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194662/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194684",
+        "title": "サオリン館長の美術館",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194684/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194656",
+        "title": "サオリン館長の科学館",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194656/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194670",
+        "title": "サオリン女将の温泉宿",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194670/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194667",
+        "title": "サオリンのキャンプ場",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194667/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194661",
+        "title": "サオリン店長のパン屋",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194661/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194676",
+        "title": "サオリン店長のカフェ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194676/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194677",
+        "title": "サオリン支配人のホテル",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194677/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38212966",
+        "title": "サオリンとイルミネーション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38212966/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194688",
+        "title": "サオリンの牧場",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194688/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38194704",
+        "title": "サオリン駅長のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194704/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38104053",
+        "title": "サオリン 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104053/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38093255",
+        "title": "サオリン 飛び出す挨拶と返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38093255/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38079834",
+        "title": "サオリン 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079834/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210525"
+      },
+      {
+        "id": "38079868",
+        "title": "黒服サオリン 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079868/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210531"
+      },
+      {
+        "id": "38082485",
+        "title": "星と宇宙 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38082485/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210572"
+      },
+      {
+        "id": "38082462",
+        "title": "星座の仲間 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38082462/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210581"
+      },
+      {
+        "id": "38051617",
+        "title": "サオリンの星座ことば",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051617/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38039082",
+        "title": "ネコミミ赤い帽子の歌うサオリン",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039082/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146558"
+      },
+      {
+        "id": "38039096",
+        "title": "サオリンの日程調整",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039096/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49148059"
+      },
+      {
+        "id": "38016434",
+        "title": "サオリン ロックな返事とツッコミ 改訂版",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38016434/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132015"
+      },
+      {
+        "id": "38017273",
+        "title": "甘え放題サオリン",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38017273/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132194"
+      },
+      {
+        "id": "38017280",
+        "title": "甘やかさないサオリン",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38017280/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132209"
+      },
+      {
+        "id": "37985793",
+        "title": "サオリンの冬の気づかい",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/37985793/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132229"
+      },
+      {
+        "id": "37985825",
+        "title": "サオリンの冬も甘え放題",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/37985825/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132241"
+      },
+      {
+        "id": "38018893",
+        "title": "ロックサオリン 強気な気持ち",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38018893/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49139444"
+      },
+      {
+        "id": "38018884",
+        "title": "ロックサオリン クールな返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38018884/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49139475"
+      },
+      {
+        "id": "38018924",
+        "title": "ロックサオリン リアルなツッコミ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38018924/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49139497"
+      },
+      {
+        "id": "38017407",
+        "title": "サオリン やさしい返事と気持ち",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38017407/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49139807"
+      },
+      {
+        "id": "38017433",
+        "title": "サオリン 音楽ときらきらリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38017433/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49139836"
+      },
+      {
+        "id": "38017412",
+        "title": "サオリン 毎日の気づかいと返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38017412/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49139866"
+      },
+      {
+        "id": "37954217",
+        "title": "動くサオリン あいさつと気持ち",
+        "type": "animatedSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/37954217/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49102121"
+      },
+      {
+        "id": "37963866",
+        "title": "サオリン公式３ 季節のあいさつとお祝い",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/37963866/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49090965"
+      },
+      {
+        "id": "34207484",
+        "title": "サオリン公式１ あいさつと気づかい",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/34207484/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "global-designs",
+    "name": "グローバルデザイン",
+    "representative": "グローバルデザイン",
+    "description": "英語タイトルのグローバル向け作品をまとめています。",
+    "mark": "G",
+    "accent": "#c5b6d8",
+    "category": "グローバル",
+    "products": [
+      {
+        "id": "38229183",
+        "title": "Saorin Fold Pouch: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229183/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098048",
+        "title": "Saorin Rosy Curl: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098048/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38194717",
+        "title": "Spaniel Dog: Daily Replies",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194717/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38194674",
+        "title": "Dachshund Dog: Daily Replies",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194674/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38194669",
+        "title": "Tabby Cat: Daily Replies",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194669/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229194",
+        "title": "Bellows Buddy: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229194/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229213",
+        "title": "Egg Topper: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229213/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229189",
+        "title": "Sleepy Kettle: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229189/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229196",
+        "title": "Spiral Shaving: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229196/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229199",
+        "title": "Bouncy Stones: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229199/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229204",
+        "title": "Droopy Succulent: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229204/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229197",
+        "title": "Hugging Mitten: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229197/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229200",
+        "title": "Weepy Sponge: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229200/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229201",
+        "title": "Zip Pouch: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229201/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229195",
+        "title": "Shy Eraser: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229195/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229206",
+        "title": "Bowing Cracker: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229206/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38229219",
+        "title": "Drowsy Lantern: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38229219/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38217180",
+        "title": "Waving Mushroom: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38217180/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38217178",
+        "title": "Cheering Sock: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38217178/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38217187",
+        "title": "Blushing Fan: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38217187/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38217193",
+        "title": "Firm Dumpling: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38217193/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38217194",
+        "title": "Winding Buddy: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38217194/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38217199",
+        "title": "Sprout Can: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38217199/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38217190",
+        "title": "Happy Envelope: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38217190/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38194663",
+        "title": "Rabbit: Daily Replies",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194663/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38194678",
+        "title": "Hamster: Daily Replies",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194678/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38097996",
+        "title": "Graphite Pebble: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38097996/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098002",
+        "title": "Navy Cushion: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098002/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098010",
+        "title": "Olive Pod: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098010/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098030",
+        "title": "Slate Puddle: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098030/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098009",
+        "title": "Rust Cone: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098009/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098025",
+        "title": "Moss Block: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098025/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098005",
+        "title": "Navy Droplet: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098005/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098007",
+        "title": "Sand Loaf: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098007/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098024",
+        "title": "Grey Fold: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098024/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098016",
+        "title": "Denim Puff: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098016/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098019",
+        "title": "Bronze Bean: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098019/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098036",
+        "title": "Sage Stone: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098036/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098012",
+        "title": "Black Parcel: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098012/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098023",
+        "title": "Steel Sprout: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098023/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098021",
+        "title": "Khaki Lump: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098021/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098038",
+        "title": "Coffee Puff: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098038/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098031",
+        "title": "Deep Teal Pod: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098031/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098072",
+        "title": "Ash Wedge: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098072/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098029",
+        "title": "Ochre Pebble: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098029/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098033",
+        "title": "Midnight Squish: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098033/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098043",
+        "title": "Apricot Ripple: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098043/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098035",
+        "title": "Lilac Pebble: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098035/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098039",
+        "title": "Mint Pillow: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098039/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098049",
+        "title": "Honey Puddle: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098049/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098045",
+        "title": "Salmon Rice: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098045/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098046",
+        "title": "Blue Puff: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098046/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098040",
+        "title": "Butter Wedge: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098040/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38098042",
+        "title": "Seafoam Loop: Big Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38098042/ja",
+        "verified": true,
+        "global": true
+      }
+    ]
+  },
+  {
+    "id": "saoru",
+    "name": "SAORU",
+    "representative": "SAORU",
+    "description": "音楽が大好き。日常のあいさつや季節の気分を、音楽仲間と一緒に届けます。",
+    "mark": "R",
+    "accent": "#9e9bd0",
+    "category": "人物",
+    "products": [
+      {
+        "id": "38228838",
+        "title": "SAORUの大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38228838/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38104068",
+        "title": "SAORU 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104068/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38079832",
+        "title": "SAORU 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079832/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210539"
+      },
+      {
+        "id": "38021318",
+        "title": "SAORUのクリスマス",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38021318/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146258"
+      },
+      {
+        "id": "37996072",
+        "title": "SAORUの気持ちと季節",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/37996072/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49108001"
+      },
+      {
+        "id": "37996071",
+        "title": "SAORUの毎日と音楽",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/37996071/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49107619"
+      }
+    ]
+  },
+  {
+    "id": "onpu",
+    "name": "おんぷ氏",
+    "representative": "おんぷ氏",
+    "description": "ゆるい表情と音楽好きな空気が魅力。毎日の返事や音楽トークにぴったり。",
+    "mark": "♪",
+    "accent": "#d3a0cf",
+    "category": "おんぷ氏",
+    "products": [
+      {
+        "id": "38104040",
+        "title": "おんぷ氏 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104040/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38104059",
+        "title": "おんぷ氏 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104059/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38077295",
+        "title": "おんぷ氏の練習あるある",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38077295/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38076624",
+        "title": "おんぷ氏の仕事敬語",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38076624/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071821",
+        "title": "おんぷ氏のライブ裏側",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071821/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071787",
+        "title": "おんぷ氏の歌う日",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071787/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071786",
+        "title": "おんぷ氏の楽器練習",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071786/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071798",
+        "title": "おんぷ氏のセッション連絡",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071798/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071802",
+        "title": "おんぷ氏の客席から応援",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071802/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071788",
+        "title": "おんぷ氏の仲間を労う日",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071788/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38050635",
+        "title": "おんぷ氏 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38050635/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210473"
+      },
+      {
+        "id": "38039099",
+        "title": "おんぷ氏 バンドの日程調整",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039099/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49147810"
+      },
+      {
+        "id": "38039093",
+        "title": "おんぷ氏の音楽ツッコミ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039093/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49148032"
+      },
+      {
+        "id": "38011372",
+        "title": "おんぷ氏のゆるい音楽生活",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38011372/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49120512"
+      },
+      {
+        "id": "38011342",
+        "title": "おんぷ氏の音楽仲間と日常",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38011342/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49120597"
+      },
+      {
+        "id": "38016454",
+        "title": "おんぷ氏の毎日つかう一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38016454/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49131781"
+      },
+      {
+        "id": "38016437",
+        "title": "おんぷ氏の気のきく一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38016437/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49131989"
+      }
+    ]
+  },
+  {
+    "id": "black-cat",
+    "name": "ひねくれ黒猫",
+    "representative": "ひねくれ黒猫",
+    "description": "素直じゃないけど憎めない黒猫。短い返事や、ちょっとしたツッコミ担当。",
+    "mark": "猫",
+    "accent": "#7d7589",
+    "category": "猫",
+    "products": [
+      {
+        "id": "38228843",
+        "title": "ひねくれ猫の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38228843/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38104054",
+        "title": "ひねくれ黒猫 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104054/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38077330",
+        "title": "ひねくれ猫の本音",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38077330/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071808",
+        "title": "ひねくれ猫の断り上手",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071808/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071796",
+        "title": "ひねくれ猫の返信事情",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071796/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071801",
+        "title": "ひねくれ猫の省エネ生活",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071801/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071790",
+        "title": "ひねくれ猫の仕事の本音",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071790/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071828",
+        "title": "ひねくれ猫の家族連絡",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071828/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071794",
+        "title": "ひねくれ猫の友達づきあい",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071794/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38052849",
+        "title": "ひねくれ黒猫 音楽連絡・手書き版",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052849/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49161764"
+      },
+      {
+        "id": "38050631",
+        "title": "ひねくれ猫 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38050631/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210477"
+      },
+      {
+        "id": "38039083",
+        "title": "ひねくれ黒猫のツッコミ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039083/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49147709"
+      },
+      {
+        "id": "38038247",
+        "title": "動く！ひねくれ黒猫の一言",
+        "type": "animatedSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38038247/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49148131"
+      },
+      {
+        "id": "38011336",
+        "title": "ひねくれ黒猫の一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38011336/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49118212"
+      },
+      {
+        "id": "38011387",
+        "title": "ひねくれ黒猫のしれっと返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38011387/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49120290"
+      },
+      {
+        "id": "38011354",
+        "title": "ひねくれ黒猫の素直じゃない気持ち",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38011354/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49120408"
+      },
+      {
+        "id": "38021307",
+        "title": "ひねくれ黒猫の音楽連絡",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38021307/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146205"
+      },
+      {
+        "id": "37985782",
+        "title": "冬でもひねくれ黒猫",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/37985782/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132138"
+      }
+    ]
+  },
+  {
+    "id": "calico",
+    "name": "ひねくれ三毛猫",
+    "representative": "ひねくれ三毛猫",
+    "description": "関西弁も得意な三毛猫。気持ちをひとひねりして伝える、軽快なリアクション役。",
+    "mark": "三",
+    "accent": "#d99b69",
+    "category": "猫",
+    "products": [
+      {
+        "id": "38117702",
+        "title": "ひねくれ三毛猫 冬の標準語",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38117702/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38104047",
+        "title": "関西三毛猫 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104047/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38104060",
+        "title": "関西三毛猫 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104060/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38077300",
+        "title": "ひねくれ三毛猫のツッコミ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38077300/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38077306",
+        "title": "ひねくれ三毛猫の本音",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38077306/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071812",
+        "title": "関西三毛猫の相づち",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071812/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205453"
+      },
+      {
+        "id": "38071811",
+        "title": "関西三毛猫のお願い",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071811/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205455"
+      },
+      {
+        "id": "38071809",
+        "title": "関西三毛猫の待ち合わせ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071809/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205459"
+      },
+      {
+        "id": "38071813",
+        "title": "関西三毛猫の食いしん坊",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071813/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205465"
+      },
+      {
+        "id": "38071810",
+        "title": "関西三毛猫の褒め上手",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071810/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205467"
+      },
+      {
+        "id": "38071805",
+        "title": "関西三毛猫の見守り隊",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071805/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205474"
+      },
+      {
+        "id": "38079823",
+        "title": "三毛猫 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079823/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210482"
+      },
+      {
+        "id": "38039084",
+        "title": "ひねくれ三毛猫のお正月",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039084/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49147717"
+      },
+      {
+        "id": "38039100",
+        "title": "ひねくれ三毛猫 冬の本音",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039100/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49147729"
+      },
+      {
+        "id": "38017274",
+        "title": "関西弁三毛猫のしれっと返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38017274/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132251"
+      },
+      {
+        "id": "38017285",
+        "title": "関西弁三毛猫のツッコミ日常",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38017285/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132258"
+      },
+      {
+        "id": "38017277",
+        "title": "関西弁三毛猫の素直じゃない気持ち",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38017277/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132273"
+      },
+      {
+        "id": "37985790",
+        "title": "冬の関西弁三毛猫",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/37985790/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49132177"
+      }
+    ]
+  },
+  {
+    "id": "otter-birds",
+    "name": "ラッコと小鳥",
+    "representative": "ラッコと小鳥",
+    "description": "ラッコと小鳥のコンビ。やさしい気づかいや、家族・友だちへの連絡をお手伝い。",
+    "mark": "♡",
+    "accent": "#8eb9b1",
+    "category": "海と空の動物",
+    "products": [
+      {
+        "id": "38103457",
+        "title": "ちゃっかりラッコ 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103457/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38079838",
+        "title": "ラッコと小鳥 文字なしの表情",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079838/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210559"
+      },
+      {
+        "id": "38052887",
+        "title": "ラッコとシマエナガの音楽なかま",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052887/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49161416"
+      },
+      {
+        "id": "38052865",
+        "title": "ラッコとシマエナガのお返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052865/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49161423"
+      },
+      {
+        "id": "38052876",
+        "title": "ラッコとシマエナガのやさしい一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052876/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49161440"
+      },
+      {
+        "id": "38052853",
+        "title": "ラッコとシマエナガのリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052853/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49161455"
+      },
+      {
+        "id": "38052885",
+        "title": "ラッコとシマエナガの毎日あいさつ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052885/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49161465"
+      },
+      {
+        "id": "38052857",
+        "title": "ラッコとシマエナガの丁寧な気づかい",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052857/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49161475"
+      },
+      {
+        "id": "38051217",
+        "title": "ラッコと小鳥のやさしい敬語",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051217/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205405"
+      },
+      {
+        "id": "38051223",
+        "title": "ラッコと小鳥の家族だより",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051223/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205409"
+      },
+      {
+        "id": "38051202",
+        "title": "ラッコと小鳥の夜の労い",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051202/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205413"
+      },
+      {
+        "id": "38051206",
+        "title": "ラッコと小鳥のはじめの一歩",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051206/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205415"
+      }
+    ]
+  },
+  {
+    "id": "forest",
+    "name": "森の音楽なかま",
+    "representative": "森のなかまたち",
+    "description": "森の仲間が音楽や日々の応援を届けます。みんなでわいわい使えるリアクション。",
+    "mark": "森",
+    "accent": "#91ad8a",
+    "category": "森の仲間",
+    "products": [
+      {
+        "id": "38104079",
+        "title": "しずく森のなかまたち 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104079/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38079855",
+        "title": "森の音楽隊 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079855/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210507"
+      },
+      {
+        "id": "38052841",
+        "title": "森のオーケストラのやさしい一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052841/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49153863"
+      },
+      {
+        "id": "38052842",
+        "title": "森のオーケストラのお返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052842/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49153897"
+      },
+      {
+        "id": "38052863",
+        "title": "森のオーケストラのお出かけ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052863/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49161407"
+      },
+      {
+        "id": "38051183",
+        "title": "森の音楽教室れんらく",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051183/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205367"
+      },
+      {
+        "id": "38051196",
+        "title": "森の本番まえの一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051196/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205371"
+      },
+      {
+        "id": "38051205",
+        "title": "森の仲間のそっと応援",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051205/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205374"
+      },
+      {
+        "id": "38051190",
+        "title": "森の音楽あいさつ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051190/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205379"
+      }
+    ]
+  },
+  {
+    "id": "aquarium",
+    "name": "水族館のなかまたち",
+    "representative": "水族館のなかまたち",
+    "description": "水族館の生きものたちと、サオリン園長。お出かけや連絡を楽しく彩ります。",
+    "mark": "海",
+    "accent": "#7daec0",
+    "category": "水族館の生きもの",
+    "products": [
+      {
+        "id": "38079863",
+        "title": "水族館 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079863/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210501"
+      },
+      {
+        "id": "38051184",
+        "title": "水族館の返事ダジャレ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051184/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205338"
+      },
+      {
+        "id": "38051195",
+        "title": "水族館と旅の連絡",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051195/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205341"
+      },
+      {
+        "id": "38051179",
+        "title": "水族館の連絡敬語",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051179/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205345"
+      },
+      {
+        "id": "38051185",
+        "title": "水族館の気持ちことば",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051185/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49205363"
+      },
+      {
+        "id": "38039090",
+        "title": "サオリン園長のどうぶつ園 2",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039090/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146353"
+      },
+      {
+        "id": "38039087",
+        "title": "サオリン園長のすいぞくかん 2",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039087/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146365"
+      },
+      {
+        "id": "38039095",
+        "title": "サオリン園長のどうぶつ園 3 旅行編",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039095/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49147681"
+      },
+      {
+        "id": "38039091",
+        "title": "サオリン園長のすいぞくかん 3 旅行編",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38039091/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49147700"
+      },
+      {
+        "id": "38021320",
+        "title": "サオリン園長のどうぶつ園",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38021320/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146321"
+      },
+      {
+        "id": "38021322",
+        "title": "サオリン園長のすいぞくかん",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38021322/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146332"
+      }
+    ]
+  },
+  {
+    "id": "dog",
+    "name": "ちゃっかり犬",
+    "representative": "ちゃっかり犬",
+    "description": "ちゃっかり、しれっと。お願いや便乗を、愛嬌たっぷりに伝える犬。",
+    "mark": "犬",
+    "accent": "#d9b36f",
+    "category": "犬",
+    "products": [
+      {
+        "id": "38079833",
+        "title": "ちゃっかり犬 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079833/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210511"
+      },
+      {
+        "id": "38051619",
+        "title": "ちゃっかり犬 第1弾",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051619/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49153823"
+      },
+      {
+        "id": "38052829",
+        "title": "ちゃっかり犬 第2弾・便乗とお願い",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052829/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49153838"
+      },
+      {
+        "id": "38052835",
+        "title": "ちゃっかり犬 第3弾・しれっと得する",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052835/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49153856"
+      }
+    ]
+  },
+  {
+    "id": "dragon",
+    "name": "口だけ強いドラゴン",
+    "representative": "毒舌ドラゴン",
+    "description": "低温のひとことが得意なドラゴン。強めの返事やツッコミを送りたいときに。",
+    "mark": "竜",
+    "accent": "#8f9b9d",
+    "category": "ファンタジー",
+    "products": [
+      {
+        "id": "38082458",
+        "title": "口だけドラゴン 文字なしの表情",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38082458/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210564"
+      },
+      {
+        "id": "38051611",
+        "title": "口だけ強い毒舌ドラゴン",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051611/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49148111"
+      },
+      {
+        "id": "38051608",
+        "title": "口だけ強いドラゴン 低温の一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38051608/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49148122"
+      }
+    ]
+  },
+  {
+    "id": "yumin",
+    "name": "ピアノの妖精ゆーみん",
+    "representative": "ゆーみん",
+    "description": "ピアノとやさしい気持ちを届ける妖精。あいさつや応援をふんわり伝えます。",
+    "mark": "音",
+    "accent": "#c99ab3",
+    "category": "ピアノうさぎ",
+    "products": [
+      {
+        "id": "38155865",
+        "title": "ピアノうさぎ 飛び出す挨拶と返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38155865/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38110111",
+        "title": "ピアノうさぎ 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38110111/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38104051",
+        "title": "鍵盤耳ゆーみん 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104051/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38022036",
+        "title": "ピアノの妖精ゆーみん1 毎日使える挨拶",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38022036/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49140438"
+      },
+      {
+        "id": "38022033",
+        "title": "ピアノの妖精ゆーみん2 応援と気持ち",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38022033/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49140469"
+      },
+      {
+        "id": "38022044",
+        "title": "ピアノの妖精ゆーみん3 音楽とやさしい返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38022044/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49140496"
+      }
+    ]
+  },
+  {
+    "id": "pumm",
+    "name": "PUMMと仲間たち",
+    "representative": "PUMM",
+    "description": "歌とピアノが大好きなPUMMと仲間たち。音楽の会話や日々のリアクションに。",
+    "mark": "P",
+    "accent": "#d8a5ae",
+    "category": "PUMM",
+    "products": [
+      {
+        "id": "38194666",
+        "title": "PUMMのひとことセッション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194666/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38194694",
+        "title": "PUMMの予定あわせ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38194694/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38021325",
+        "title": "PUMMと仲間たち",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38021325/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146282"
+      }
+    ]
+  },
+  {
+    "id": "bear-rabbit",
+    "name": "くまとウサギ",
+    "representative": "くまとウサギ",
+    "description": "なかよしのくまとウサギ。歌や遊びの会話を、ほのぼのした雰囲気で届けます。",
+    "mark": "♡",
+    "accent": "#b6a082",
+    "category": "動物",
+    "products": [
+      {
+        "id": "38021324",
+        "title": "くまとウサギのうたあそび",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38021324/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146235"
+      }
+    ]
+  },
+  {
+    "id": "other-cats",
+    "name": "猫のなかまたち",
+    "representative": "猫のなかまたち",
+    "description": "のんびりした茶トラや、沖縄ことばの猫など。気軽なひとことを届ける仲間です。",
+    "mark": "猫",
+    "accent": "#d4a47d",
+    "category": "猫",
+    "products": [
+      {
+        "id": "38104036",
+        "title": "南国茶トラ 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104036/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38103450",
+        "title": "のんびり猫 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103450/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071800",
+        "title": "茶トラのなんくる休日",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071800/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071803",
+        "title": "茶トラのゆるいお返事",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071803/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38079830",
+        "title": "南国茶トラ 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079830/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210497"
+      },
+      {
+        "id": "38079829",
+        "title": "のんびり猫 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079829/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210552"
+      },
+      {
+        "id": "38052868",
+        "title": "なんくるないさー茶トラ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38052868/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49161775"
+      },
+      {
+        "id": "38021311",
+        "title": "のんびり猫のやさしい一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38021311/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146220"
+      }
+    ]
+  },
+  {
+    "id": "zoo",
+    "name": "サオリン園長と動物たち",
+    "representative": "動物園のなかまたち",
+    "description": "動物園の仲間たちが、言葉のいらない表情で気持ちを届けます。",
+    "mark": "動",
+    "accent": "#8fa878",
+    "category": "動物園の生きもの",
+    "products": [
+      {
+        "id": "38071825",
+        "title": "動物園の家族れんらく",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071825/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071818",
+        "title": "動物園のおでかけ日和",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071818/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38071817",
+        "title": "動物園の仕事おつかれ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071817/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38079836",
+        "title": "動物園 文字なしリアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079836/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210556"
+      }
+    ]
+  },
+  {
+    "id": "owl",
+    "name": "まどろみフクロウ",
+    "representative": "まどろみフクロウ",
+    "description": "のんびりしたフクロウの表情で、毎日の返事やリアクションを。",
+    "mark": "梟",
+    "accent": "#a79584",
+    "category": "鳥",
+    "products": [
+      {
+        "id": "38079857",
+        "title": "まどろみフクロウ 文字なしの表情",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38079857/ja",
+        "verified": true,
+        "global": true,
+        "creatorId": "49210545"
+      }
+    ]
+  },
+  {
+    "id": "tomo",
+    "name": "トモさんとサオリン",
+    "representative": "トモさん",
+    "description": "トモさんとサオリンのコンビ。ふたりの会話や日常をスタンプで楽しめます。",
+    "mark": "T",
+    "accent": "#89a4ae",
+    "category": "人物",
+    "products": [
+      {
+        "id": "38021349",
+        "title": "トモさんとサオリン",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38021349/ja",
+        "verified": true,
+        "global": false,
+        "creatorId": "49146304"
+      }
+    ]
+  },
+  {
+    "id": "named-38200668",
+    "name": "びっくりハトの関西弁リアクション",
+    "representative": "びっくりハトの関西弁リアクション",
+    "description": "びっくりハトの関西弁リアクションの作品をまとめています。",
+    "mark": "び",
+    "accent": "#d8b8a5",
+    "category": "キャラクター",
+    "products": [
+      {
+        "id": "38200668",
+        "title": "びっくりハトの関西弁リアクション",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38200668/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38200185",
+    "name": "すぐ立つアザラシ",
+    "representative": "すぐ立つアザラシ",
+    "description": "すぐ立つアザラシの作品をまとめています。",
+    "mark": "す",
+    "accent": "#d8b8a5",
+    "category": "関西弁キャラクター",
+    "products": [
+      {
+        "id": "38200185",
+        "title": "すぐ立つアザラシ 関西弁",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38200185/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38214338",
+    "name": "気ぃ強いヒヨコ",
+    "representative": "気ぃ強いヒヨコ",
+    "description": "気ぃ強いヒヨコの作品をまとめています。",
+    "mark": "気",
+    "accent": "#d8b8a5",
+    "category": "関西弁キャラクター",
+    "products": [
+      {
+        "id": "38214338",
+        "title": "気ぃ強いヒヨコ 関西弁",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38214338/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38103481",
+        "title": "気ぃ強いヒヨコ 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103481/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38214351",
+    "name": "顔に出るおにぎり",
+    "representative": "顔に出るおにぎり",
+    "description": "顔に出るおにぎりの作品をまとめています。",
+    "mark": "顔",
+    "accent": "#d8b8a5",
+    "category": "関西弁キャラクター",
+    "products": [
+      {
+        "id": "38214351",
+        "title": "顔に出るおにぎり 関西弁",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38214351/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38103453",
+        "title": "顔に出るおにぎり 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103453/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38214374",
+    "name": "ノリだけのエビ",
+    "representative": "ノリだけのエビ",
+    "description": "ノリだけのエビの作品をまとめています。",
+    "mark": "ノ",
+    "accent": "#d8b8a5",
+    "category": "関西弁キャラクター",
+    "products": [
+      {
+        "id": "38214374",
+        "title": "ノリだけのエビ 関西弁",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38214374/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38103437",
+        "title": "ノリだけのエビ 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103437/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38214340",
+    "name": "散らかるタンポポ",
+    "representative": "散らかるタンポポ",
+    "description": "散らかるタンポポの作品をまとめています。",
+    "mark": "散",
+    "accent": "#d8b8a5",
+    "category": "関西弁キャラクター",
+    "products": [
+      {
+        "id": "38214340",
+        "title": "散らかるタンポポ 関西弁",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38214340/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38103439",
+        "title": "散らかるタンポポ 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103439/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38214339",
+    "name": "強がりプリン",
+    "representative": "強がりプリン",
+    "description": "強がりプリンの作品をまとめています。",
+    "mark": "強",
+    "accent": "#d8b8a5",
+    "category": "関西弁キャラクター",
+    "products": [
+      {
+        "id": "38214339",
+        "title": "強がりプリン 関西弁",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38214339/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38103440",
+        "title": "強がりプリン 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103440/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38228836",
+    "name": "勢いだけのモグラ",
+    "representative": "勢いだけのモグラ",
+    "description": "勢いだけのモグラの作品をまとめています。",
+    "mark": "勢",
+    "accent": "#d8b8a5",
+    "category": "関西弁キャラクター",
+    "products": [
+      {
+        "id": "38228836",
+        "title": "勢いだけのモグラ 関西弁",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38228836/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38104086",
+        "title": "勢いだけのモグラ 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104086/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38104038",
+    "name": "花便りのなかまたち",
+    "representative": "花便りのなかまたち",
+    "description": "花便りのなかまたちの作品をまとめています。",
+    "mark": "花",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38104038",
+        "title": "花便りのなかまたち 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104038/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38104041",
+    "name": "こむぎ町のなかまたち",
+    "representative": "こむぎ町のなかまたち",
+    "description": "こむぎ町のなかまたちの作品をまとめています。",
+    "mark": "こ",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38104041",
+        "title": "こむぎ町のなかまたち 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104041/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38104055",
+    "name": "潮風のなかまたち",
+    "representative": "潮風のなかまたち",
+    "description": "潮風のなかまたちの作品をまとめています。",
+    "mark": "潮",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38104055",
+        "title": "潮風のなかまたち 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104055/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38104050",
+    "name": "夕空のなかまたち",
+    "representative": "夕空のなかまたち",
+    "description": "夕空のなかまたちの作品をまとめています。",
+    "mark": "夕",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38104050",
+        "title": "夕空のなかまたち 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38104050/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38103494",
+    "name": "まるっとアザラシ",
+    "representative": "まるっとアザラシ",
+    "description": "まるっとアザラシの作品をまとめています。",
+    "mark": "ま",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38103494",
+        "title": "まるっとアザラシ 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103494/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38103485",
+    "name": "どたばたペンギン",
+    "representative": "どたばたペンギン",
+    "description": "どたばたペンギンの作品をまとめています。",
+    "mark": "ど",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38103485",
+        "title": "どたばたペンギン 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103485/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38103448",
+    "name": "もふもふアルパカ",
+    "representative": "もふもふアルパカ",
+    "description": "もふもふアルパカの作品をまとめています。",
+    "mark": "も",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38103448",
+        "title": "もふもふアルパカ 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103448/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38103445",
+    "name": "ためこみリス",
+    "representative": "ためこみリス",
+    "description": "ためこみリスの作品をまとめています。",
+    "mark": "た",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38103445",
+        "title": "ためこみリス 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103445/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38103459",
+    "name": "ころころハリネズミ",
+    "representative": "ころころハリネズミ",
+    "description": "ころころハリネズミの作品をまとめています。",
+    "mark": "こ",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38103459",
+        "title": "ころころハリネズミ 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103459/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38103465",
+    "name": "空想の冬休み",
+    "representative": "空想の冬休み",
+    "description": "空想の冬休みの作品をまとめています。",
+    "mark": "空",
+    "accent": "#d8b8a5",
+    "category": "季節のキャラクター",
+    "products": [
+      {
+        "id": "38103465",
+        "title": "空想の冬休み 冬の大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38103465/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38071820",
+    "name": "やわらか敬語の動物たち",
+    "representative": "やわらか敬語の動物たち",
+    "description": "やわらか敬語の動物たちの作品をまとめています。",
+    "mark": "や",
+    "accent": "#d8b8a5",
+    "category": "動物",
+    "products": [
+      {
+        "id": "38071820",
+        "title": "動物たちのやわらか敬語",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38071820/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  }
+]
