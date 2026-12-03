@@ -10,6 +10,30 @@
     "category": "人物",
     "products": [
       {
+        "id": "38418820",
+        "title": "星きらめくサオリン",
+        "type": "popupSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38418820/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38422729",
+        "title": "サオリンの大げさな一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422729/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38429319",
+        "title": "サオリンの舞台うらリアクション",
+        "type": "popupSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38429319/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "6b0bd23f9f308d618d52916f",
         "title": "サオリンの冬も甘え放題 絵文字",
         "type": "emoji",
@@ -375,6 +399,198 @@
     "accent": "#c5b6d8",
     "category": "グローバル",
     "products": [
+      {
+        "id": "38422735",
+        "title": "Sunny Fold: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422735/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422705",
+        "title": "White Cloud: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422705/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422711",
+        "title": "Seedling Pebble: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422711/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422723",
+        "title": "Blue Puddle: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422723/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422708",
+        "title": "Lavender Cap Acorn: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422708/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422725",
+        "title": "Leaf Parcel: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422725/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422740",
+        "title": "Sleepy Comet: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422740/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422715",
+        "title": "Leaf Topped Cushion: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422715/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422714",
+        "title": "Apricot Sprout: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422714/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422717",
+        "title": "Thunder Dumpling: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422717/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422712",
+        "title": "Popcorn Bounce: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422712/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422719",
+        "title": "Coral Blob: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422719/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422738",
+        "title": "Lime Cube: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422738/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422732",
+        "title": "Music Bud: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422732/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422718",
+        "title": "Peach Meteor: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422718/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422741",
+        "title": "Soft Bean: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422741/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422736",
+        "title": "Mint Hexagon: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422736/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422720",
+        "title": "Mango Bounce: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422720/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422748",
+        "title": "Tilted Droplet: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422748/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422750",
+        "title": "Pink Berry: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422750/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422727",
+        "title": "Brown Pebble: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422727/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422730",
+        "title": "Sprout Rocket: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422730/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422745",
+        "title": "Puffy Coconut: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422745/ja",
+        "verified": true,
+        "global": true
+      },
+      {
+        "id": "38422746",
+        "title": "Curly Wind Puff: Wordless Reactions",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422746/ja",
+        "verified": true,
+        "global": true
+      },
       {
         "id": "38229183",
         "title": "Saorin Fold Pouch: Big Reactions",
@@ -882,6 +1098,22 @@
     "category": "おんぷ氏",
     "products": [
       {
+        "id": "38422709",
+        "title": "おんぷ氏のノリのいい一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422709/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38429330",
+        "title": "おんぷ氏の音楽仲間リアクション",
+        "type": "popupSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38429330/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38104040",
         "title": "おんぷ氏 冬のひとこと",
         "type": "sticker",
@@ -1035,6 +1267,14 @@
     "accent": "#7d7589",
     "category": "猫",
     "products": [
+      {
+        "id": "38429327",
+        "title": "ひねくれ黒猫の無言の本音",
+        "type": "popupSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38429327/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38228843",
         "title": "ひねくれ猫の大げさな一言",
@@ -1199,6 +1439,22 @@
     "accent": "#d99b69",
     "category": "猫",
     "products": [
+      {
+        "id": "38422710",
+        "title": "三毛猫の大げさな関西一言",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422710/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38429310",
+        "title": "関西三毛猫の顔に出る返事",
+        "type": "popupSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38429310/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38117702",
         "title": "ひねくれ三毛猫 冬の標準語",
@@ -1772,6 +2028,14 @@
     "category": "ピアノうさぎ",
     "products": [
       {
+        "id": "38429313",
+        "title": "ゆーみんうさぎの音楽な日々",
+        "type": "popupSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38429313/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38155865",
         "title": "ピアノうさぎ 飛び出す挨拶と返事",
         "type": "sticker",
@@ -2118,6 +2382,14 @@
     "category": "関西弁キャラクター",
     "products": [
       {
+        "id": "38422716",
+        "title": "顔に出るおにぎり 標準語",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422716/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38214351",
         "title": "顔に出るおにぎり 関西弁",
         "type": "sticker",
@@ -2145,6 +2417,14 @@
     "category": "関西弁キャラクター",
     "products": [
       {
+        "id": "38422706",
+        "title": "ノリだけのエビ 標準語",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422706/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38214374",
         "title": "ノリだけのエビ 関西弁",
         "type": "sticker",
@@ -2171,6 +2451,14 @@
     "accent": "#d8b8a5",
     "category": "関西弁キャラクター",
     "products": [
+      {
+        "id": "38422726",
+        "title": "散らかるタンポポ 標準語",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38422726/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38214340",
         "title": "散らかるタンポポ 関西弁",

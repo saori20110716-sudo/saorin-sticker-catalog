@@ -1,6 +1,7 @@
 const typeLabels = {
   sticker: "スタンプ",
   animatedSticker: "動くスタンプ",
+  popupSticker: "ポップアップスタンプ",
   emoji: "絵文字",
   theme: "着せかえ",
 };
@@ -92,6 +93,7 @@ function isStoreUrl(url, type) {
   const patterns = {
     sticker: stickerPattern,
     animatedSticker: stickerPattern,
+    popupSticker: stickerPattern,
     emoji: /^https:\/\/store\.line\.me\/emojishop\/product\/[0-9a-f]{24}\/ja\/?$/i,
     theme: /^https:\/\/store\.line\.me\/themeshop\/product\/\d+\/ja\/?$/,
   };
@@ -106,7 +108,11 @@ function getProductImageUrl(product) {
   if (product.type === "emoji") {
     return `https://stickershop.line-scdn.net/sticonshop/v1/product/${product.id}/iPhone/main.png?v=1`;
   }
-  if (product.type === "sticker" || product.type === "animatedSticker") {
+  if (
+    product.type === "sticker" ||
+    product.type === "animatedSticker" ||
+    product.type === "popupSticker"
+  ) {
     return `https://stickershop.line-scdn.net/stickershop/v1/product/${product.id}/LINEStorePC/main.png?v=1`;
   }
   return null;
