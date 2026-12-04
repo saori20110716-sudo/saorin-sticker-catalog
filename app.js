@@ -25,6 +25,7 @@ const searchInput = document.querySelector("#search-input");
 const resultCount = document.querySelector("#result-count");
 const emptyState = document.querySelector("#empty-state");
 const loadError = document.querySelector("#load-error");
+const introStats = document.querySelector("#intro-stats");
 
 function compareCharacters(left, right) {
   const orderFor = (character) => {
@@ -277,6 +278,31 @@ function getMatchingProducts(character) {
   });
 }
 
+function renderIntroStats() {
+  const products = window.catalogCharacters.flatMap((character) => character.products);
+  const typeCounts = Object.entries(typeLabels)
+    .map(([type, label]) => ({
+      label,
+      count: products.filter((product) => product.type === type).length,
+    }))
+    .filter(({ count }) => count > 0);
+
+  const summary = document.createElement("p");
+  summary.className = "intro-stats-summary";
+  summary.textContent = `掲載作品 ${products.length}点・${typeCounts.length}種類`;
+
+  const breakdown = document.createElement("ul");
+  breakdown.className = "intro-type-breakdown";
+  breakdown.setAttribute("aria-label", "商品タイプ別の掲載数");
+  for (const { label, count } of typeCounts) {
+    const item = document.createElement("li");
+    item.textContent = `${label} ${count}点`;
+    breakdown.append(item);
+  }
+
+  introStats.replaceChildren(summary, breakdown);
+}
+
 function renderCharacters() {
   const characters = window.catalogCharacters
     .filter(matchesCategory)
@@ -287,13 +313,17 @@ function renderCharacters() {
   const cards = document.createElement("div");
   cards.className = "character-list";
   let visibleProductCount = 0;
+  const visibleProductTypes = new Set();
   for (const { character, products } of characters) {
     visibleProductCount += products.length;
+    for (const product of products) {
+      visibleProductTypes.add(product.type);
+    }
     cards.append(createCharacterCard(character, products));
   }
 
   characterGrid.replaceChildren(cards);
-  resultCount.textContent = `${characters.length} CHARACTERS · ${visibleProductCount} ITEMS`;
+  resultCount.textContent = `${characters.length} GROUPS · ${visibleProductCount} ITEMS · ${visibleProductTypes.size} TYPES`;
   emptyState.hidden = characters.length !== 0;
 }
 
@@ -341,6 +371,7 @@ async function startCatalog() {
     }
 
     window.catalogCharacters = validateCatalog(await response.json());
+    renderIntroStats();
     renderFilters();
     renderCharacters();
   } catch (error) {

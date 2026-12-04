@@ -296,10 +296,40 @@ p {
   margin-bottom: 10px;
 }
 
-.intro > p:last-child {
+.intro-description {
   color: var(--muted);
   font-size: 13px;
   line-height: 2;
+  margin: 0 auto;
+  max-width: 780px;
+}
+
+.intro-catalog-summary {
+  margin-top: 24px;
+}
+
+.intro-stats-summary {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.intro-type-breakdown {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.intro-type-breakdown li {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 12px;
+  padding: 4px 12px;
   margin-bottom: 0;
 }
 
@@ -1164,7 +1194,7 @@ body {
   color: #fff0cf;
 }
 
-.intro > p:last-child {
+.intro-description {
   color: #c7c0b5;
 }
 
