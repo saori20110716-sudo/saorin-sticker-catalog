@@ -10,6 +10,46 @@
     "category": "人物",
     "products": [
       {
+        "id": "38462206",
+        "title": "サオリン 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462206/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38462217",
+        "title": "星座の仲間たち 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462217/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38462218",
+        "title": "星と惑星の仲間たち 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462218/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38462227",
+        "title": "黒服ロン毛サオリン 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462227/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38430095",
+        "title": "サオリン 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38430095/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38418820",
         "title": "星きらめくサオリン",
         "type": "popupSticker",
@@ -399,6 +439,14 @@
     "accent": "#c5b6d8",
     "category": "グローバル",
     "products": [
+      {
+        "id": "38454821",
+        "title": "Calico Cat: Daily Replies",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38454821/ja",
+        "verified": true,
+        "global": true
+      },
       {
         "id": "38422735",
         "title": "Sunny Fold: Wordless Reactions",
@@ -1035,6 +1083,14 @@
     "category": "人物",
     "products": [
       {
+        "id": "38462198",
+        "title": "SAORU 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462198/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38228838",
         "title": "SAORUの大げさな一言",
         "type": "sticker",
@@ -1097,6 +1153,14 @@
     "accent": "#d3a0cf",
     "category": "おんぷ氏",
     "products": [
+      {
+        "id": "38462193",
+        "title": "おんぷ氏 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462193/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38422709",
         "title": "おんぷ氏のノリのいい一言",
@@ -1267,6 +1331,22 @@
     "accent": "#7d7589",
     "category": "猫",
     "products": [
+      {
+        "id": "38462199",
+        "title": "ひねくれ黒猫 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462199/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38430066",
+        "title": "ひねくれ黒猫 冬のひとこと",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38430066/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38429327",
         "title": "ひねくれ黒猫の無言の本音",
@@ -1439,6 +1519,14 @@
     "accent": "#d99b69",
     "category": "猫",
     "products": [
+      {
+        "id": "38462235",
+        "title": "ひねくれ関西三毛猫 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462235/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38422710",
         "title": "三毛猫の大げさな関西一言",
@@ -1624,6 +1712,14 @@
     "category": "海と空の動物",
     "products": [
       {
+        "id": "38462229",
+        "title": "ラッコと小鳥 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462229/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38103457",
         "title": "ちゃっかりラッコ 冬の大げさな一言",
         "type": "sticker",
@@ -1742,6 +1838,14 @@
     "category": "森の仲間",
     "products": [
       {
+        "id": "38462213",
+        "title": "森のオーケストラ 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462213/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38104079",
         "title": "しずく森のなかまたち 冬のひとこと",
         "type": "sticker",
@@ -1832,6 +1936,22 @@
     "accent": "#7daec0",
     "category": "水族館の生きもの",
     "products": [
+      {
+        "id": "38462222",
+        "title": "水族館の仲間たち 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462222/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38442921",
+        "title": "飛び出す！サオリンの水族館",
+        "type": "popupSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38442921/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38079863",
         "title": "水族館 文字なしリアクション",
@@ -1943,6 +2063,14 @@
     "category": "犬",
     "products": [
       {
+        "id": "38462205",
+        "title": "ちゃっかり犬 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462205/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38079833",
         "title": "ちゃっかり犬 文字なしリアクション",
         "type": "sticker",
@@ -2028,6 +2156,30 @@
     "category": "ピアノうさぎ",
     "products": [
       {
+        "id": "38462200",
+        "title": "ピアノうさぎ 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462200/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38440632",
+        "title": "ピアノうさぎのクリスマスとお正月",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38440632/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38429320",
+        "title": "ゆーみんうさぎの冬じたく",
+        "type": "popupSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38429320/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38429313",
         "title": "ゆーみんうさぎの音楽な日々",
         "type": "popupSticker",
@@ -2098,6 +2250,14 @@
     "category": "PUMM",
     "products": [
       {
+        "id": "38462221",
+        "title": "PUMMと仲間たち 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462221/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38194666",
         "title": "PUMMのひとことセッション",
         "type": "sticker",
@@ -2153,6 +2313,22 @@
     "accent": "#d4a47d",
     "category": "猫",
     "products": [
+      {
+        "id": "38462204",
+        "title": "なんくる沖縄茶トラ 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462204/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38462223",
+        "title": "のんびり猫 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462223/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38104036",
         "title": "南国茶トラ 冬のひとこと",
@@ -2233,6 +2409,22 @@
     "category": "動物園の生きもの",
     "products": [
       {
+        "id": "38462268",
+        "title": "サオリン動物園 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462268/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38442938",
+        "title": "飛び出す！サオリンのどうぶつ園",
+        "type": "popupSticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38442938/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38071825",
         "title": "動物園の家族れんらく",
         "type": "sticker",
@@ -2277,6 +2469,14 @@
     "category": "鳥",
     "products": [
       {
+        "id": "38462202",
+        "title": "まどろみフクロウ 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462202/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38079857",
         "title": "まどろみフクロウ 文字なしの表情",
         "type": "sticker",
@@ -2296,6 +2496,14 @@
     "accent": "#89a4ae",
     "category": "人物",
     "products": [
+      {
+        "id": "38462232",
+        "title": "トモさんとサオリン 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462232/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38021349",
         "title": "トモさんとサオリン",
@@ -2317,6 +2525,14 @@
     "category": "キャラクター",
     "products": [
       {
+        "id": "38462190",
+        "title": "大げさなハト 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462190/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38200668",
         "title": "びっくりハトの関西弁リアクション",
         "type": "sticker",
@@ -2336,6 +2552,14 @@
     "category": "関西弁キャラクター",
     "products": [
       {
+        "id": "38462187",
+        "title": "すぐ立つアザラシ 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462187/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38200185",
         "title": "すぐ立つアザラシ 関西弁",
         "type": "sticker",
@@ -2354,6 +2578,14 @@
     "accent": "#d8b8a5",
     "category": "関西弁キャラクター",
     "products": [
+      {
+        "id": "38462201",
+        "title": "気ぃ強いヒヨコ 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462201/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38214338",
         "title": "気ぃ強いヒヨコ 関西弁",
@@ -2381,6 +2613,14 @@
     "accent": "#d8b8a5",
     "category": "関西弁キャラクター",
     "products": [
+      {
+        "id": "38462220",
+        "title": "顔に出るおにぎり 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462220/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38422716",
         "title": "顔に出るおにぎり 標準語",
@@ -2417,6 +2657,14 @@
     "category": "関西弁キャラクター",
     "products": [
       {
+        "id": "38462197",
+        "title": "ノリだけのエビ 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462197/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38422706",
         "title": "ノリだけのエビ 標準語",
         "type": "sticker",
@@ -2451,6 +2699,14 @@
     "accent": "#d8b8a5",
     "category": "関西弁キャラクター",
     "products": [
+      {
+        "id": "38462203",
+        "title": "散らかるタンポポ 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462203/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38422726",
         "title": "散らかるタンポポ 標準語",
@@ -2487,6 +2743,14 @@
     "category": "関西弁キャラクター",
     "products": [
       {
+        "id": "38462225",
+        "title": "強がりプリン 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462225/ja",
+        "verified": true,
+        "global": false
+      },
+      {
         "id": "38214339",
         "title": "強がりプリン 関西弁",
         "type": "sticker",
@@ -2513,6 +2777,14 @@
     "accent": "#d8b8a5",
     "category": "関西弁キャラクター",
     "products": [
+      {
+        "id": "38462194",
+        "title": "勢いだけのモグラ 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462194/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38228836",
         "title": "勢いだけのモグラ 関西弁",
@@ -2597,6 +2869,22 @@
     "accent": "#d8b8a5",
     "category": "季節のキャラクター",
     "products": [
+      {
+        "id": "38462215",
+        "title": "夕空のなかまたち 仕事と日程調整",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462215/ja",
+        "verified": true,
+        "global": false
+      },
+      {
+        "id": "38462209",
+        "title": "夕空のなかまたち お出かけと待ち合わせ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462209/ja",
+        "verified": true,
+        "global": false
+      },
       {
         "id": "38104050",
         "title": "夕空のなかまたち 冬のひとこと",
@@ -2735,6 +3023,44 @@
         "title": "動物たちのやわらか敬語",
         "type": "sticker",
         "storeUrl": "https://store.line.me/stickershop/product/38071820/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38462207",
+    "name": "まるっとレトロ動物",
+    "representative": "まるっとレトロ動物",
+    "description": "レトロな動物たちが四季のあいさつや返事を届けるシリーズ。",
+    "mark": "ま",
+    "accent": "#d8b8a5",
+    "category": "動物",
+    "products": [
+      {
+        "id": "38462207",
+        "title": "まるっとレトロ動物 春夏秋冬",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38462207/ja",
+        "verified": true,
+        "global": false
+      }
+    ]
+  },
+  {
+    "id": "named-38430100",
+    "name": "水彩どうぶつ",
+    "representative": "水彩どうぶつ",
+    "description": "水彩のまるい動物たちが冬の気持ちを届けるシリーズ。",
+    "mark": "水",
+    "accent": "#a9b8cf",
+    "category": "動物",
+    "products": [
+      {
+        "id": "38430100",
+        "title": "水彩どうぶつ 冬のごあいさつ",
+        "type": "sticker",
+        "storeUrl": "https://store.line.me/stickershop/product/38430100/ja",
         "verified": true,
         "global": false
       }
